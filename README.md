@@ -6,4 +6,4 @@ Automotive software engineer based in Hanoi.
 - **Stack:** MATLAB/Simulink · C · Python
 - **Projects:** Practical tools for code comparison, CAN data, and engineering automation
 
-[Portfolio](https://long-vo-thien-portfolio.longlalonga.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/longvo92)
+[Portfolio](https://portfolio.daily-research.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/longvo92)
