@@ -1,9 +1,9 @@
-# Hi, I'm Long 👋
+# Long Vo
 
-Automotive software engineer based in Hanoi.
+Automotive software engineer · Hanoi, Vietnam
 
-- **Focus:** EV charging control · Model-Based Design · AUTOSAR
-- **Stack:** MATLAB/Simulink · C · Python
-- **Projects:** Practical tools for code comparison, CAN data, and engineering automation
+I work with models and embedded software, and build tools that make everyday engineering work easier.
+
+**MATLAB/Simulink · AUTOSAR · C · Python**
 
 [Portfolio](https://portfolio.daily-research.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/longvo92)
